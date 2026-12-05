@@ -1,3 +1,7 @@
+
+Published December 5, 2026 | Version v2.1.1
+
+
 # This implementation guide documents the structure, workflows, datasets, and analytical artifacts across The Code.zip  supporting the paper "Same Patient, Different Words, Different Diagnosis? Evaluating Semantic Stability in Clinical LLMs" on DiagnosisQA and MedQA-USMLE.
 
 Purpose: Evaluates prompt sensitivity and semantic stability of clinical LLMs across DiagnosisQA and MedQA-USMLE.
